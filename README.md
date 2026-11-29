@@ -11,7 +11,7 @@
 3. **모드팩 추가** — Prism 왼쪽 위 *Add Instance* → 왼쪽 목록의 *Import* → 아래 주소를 그대로 붙여넣고 *OK*
 
    ```
-   https://raw.githubusercontent.com/1003mjin/NoteRPG/main/notebook-rpg-prism.zip
+   https://raw.githubusercontent.com/1003mjin/NoteRPG/main/NoteRPG.zip
    ```
 
 4. **실행** — 생긴 *공책 RPG* 인스턴스를 더블클릭합니다.
