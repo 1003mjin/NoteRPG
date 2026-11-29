@@ -1,0 +1,14 @@
+# 공책 RPG modpack manifest (read by nrpg-updater.jar). tab separated: file <path> <sha512> <size> <url> [keep]
+pack	0.1.0
+minecraft	26.1.2
+neoforge	26.1.2.76
+file	mods/silentsky-0.1.0.jar	31e766c88c97b2915e648d5868c29528d487d71b4630a42e889d1b44b7092f4ae83520a3afb242b76aeb1de31de8234a91757e8ca37616ba661637cc870ce8dd	1945236	https://raw.githubusercontent.com/1003mjin/NoteRPG/main/files/silentsky-0.1.0.jar
+file	config/iris.properties	6149621f3e30c4cb6ab4ba585ae874848e5c8321a963995f80dd876ddabb9dac7acba5d5d7e4b430c29a864f2d9006c1ebb7851f724c8f1bbf89cf4583b1141a	48	https://raw.githubusercontent.com/1003mjin/NoteRPG/main/files/iris.properties	keep
+file	mods/PlayerAnimationLibMerged-1.2.9+mc.26.1.jar	4c229dc8d0e86c7be808b868a884d66d1b595d08bf571eebb28d84ae0c71192bc7459fb0f4df2e6ef9420c3be8c2a9099d6b55b0285df3c166dfc0196ed0056c	401515	https://cdn.modrinth.com/data/ha1mEyJS/versions/xzViDgSE/PlayerAnimationLibMerged-1.2.9%2Bmc.26.1.jar
+file	mods/BendableCuboidsMerged-2.0.2+mc.26.1.2.jar	442e32c4eec5beda60d8efb2c8d3d8eda46d427a934f73a97c57395eff728e0ab59da03a825d3feb33537061c11a403da52a0af1b76593a2be373087b4c08b0a	50498	https://cdn.modrinth.com/data/OI3FlFon/versions/beAwFUUC/BendableCuboidsMerged-2.0.2%2Bmc.26.1.2.jar
+file	mods/ShoulderSurfing-NeoForge-26.1.2-5.0.6.jar	69ab70d995a660ad800f8e1d4dc55e386d5f76c5c5e7eb8147eb5f4cd0332dcfe9ee46087932a2adab4ada85ead6d975611c58a8e9dde6d8dcdd7974d962b553	413756	https://cdn.modrinth.com/data/kepjj2sy/versions/tOFgrvzb/ShoulderSurfing-NeoForge-26.1.2-5.0.6.jar
+file	mods/sodium-neoforge-0.9.2+mc26.1.2.jar	899c2d888831c4044877955ab06b5333c6e17bd89b543d4f5bd0e188caca8791727bd18e5e9c5fe52cc14aa6e4173b8ba4905416914126c48d70135318ef1012	1260562	https://cdn.modrinth.com/data/AANobbMI/versions/zg4YQ9EL/sodium-neoforge-0.9.2%2Bmc26.1.2.jar
+file	mods/iris-neoforge-1.11.4+mc26.1.2.jar	751cc32fbc319e2549759aa8ed2c798fa8e3a7a32924a27f6f80f81aa2634a5d9d726828348b271d70449c6d25d1fee352cec932185aa066da109414f0a7678f	2756643	https://cdn.modrinth.com/data/YL57xq9U/versions/qE5Y7GrZ/iris-neoforge-1.11.4%2Bmc26.1.2.jar
+file	mods/DistantHorizons-3.3.3-26.1.2-fabric-neoforge.jar	c008cca63283fababf354ddc88bf76318aeea760da83cd1a491d024c369dd79b8c76fa586b05d8f001908ae7155f1e05a350e41d0476d6336bf3f9ac8a96129a	28281131	https://cdn.modrinth.com/data/uCdwusMi/versions/QHxoccsN/DistantHorizons-3.3.3-26.1.2-fabric-neoforge.jar
+file	mods/xaerominimap-neoforge-26.1.2-26.6.2.jar	270e64cac5feef399a7671190f886853718cc44c2ed7ef9b676184b375aaaf9a4e58f459832cf06c2ed969404a86ac9efbf58671bb871ca4d9c989f2774712df	2166839	https://cdn.modrinth.com/data/1bokaNcj/versions/ktORDOcM/xaerominimap-neoforge-26.1.2-26.6.2.jar
+file	shaderpacks/Noble v1.9.9.zip	737d87aebd18aa594b43f5f7ea3cbabb88d99de7d9ea2a2abbd493dcc5e8fd80ffa88044fabc746b73a6353db0c443473686f9c48946bc3ba965f0a0b2cd8862	16823335	https://cdn.modrinth.com/data/sclYVqbt/versions/5g32dX2k/Noble%20v1.9.9.zip
