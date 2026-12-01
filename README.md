@@ -30,7 +30,7 @@
 | Distant Horizons | 먼 지형 표시 |
 | Xaero's Minimap | 미니맵 |
 
-쉐이더 켜기: 게임 안에서 *옵션 → 비디오 설정 → Shader Packs* 에서 원하는 것 선택 (가벼운 순: BSL → Solas → Noble → Kappa). 쉐이더 파일은 Modrinth 공식 링크에서 받아요.
+쉐이더 켜기: 게임 안에서 *옵션 → 비디오 설정 → Shader Packs* 에서 원하는 것 선택. 쉐이더 파일은 Modrinth 공식 링크에서 받아요.
 
 ## 자주 묻는 것
 
