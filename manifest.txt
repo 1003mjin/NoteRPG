@@ -1,8 +1,8 @@
 # 공책 RPG modpack manifest (read by nrpg-updater.jar). tab separated: file <path> <sha512> <size> <url> [keep]
-pack	0.1.1
+pack	0.1.2
 minecraft	26.1.2
 neoforge	26.1.2.76
-file	mods/silentsky.jar	5d27df53c738acdf235e0c970a0c1d7a6d98dbecfb5057ccfd416299300fc7fc2c562c7d9aa4e1389258a779819dff457ef9d99bf5e47518b09cb9ec3a9faac7	1942247	https://raw.githubusercontent.com/1003mjin/NoteRPG/main/files/silentsky-0.1.1.jar
+file	mods/silentsky.jar	9e7ab3b759b96fa79cff1a152c23f18ee1ef8e684b25a8ab0d13acb1eb0899e53117dab50a14232cf3a7b558f9320c646e623da0f6849c63427d0a86073bae56	1942205	https://raw.githubusercontent.com/1003mjin/NoteRPG/main/files/silentsky-0.1.2.jar
 file	config/iris.properties	6149621f3e30c4cb6ab4ba585ae874848e5c8321a963995f80dd876ddabb9dac7acba5d5d7e4b430c29a864f2d9006c1ebb7851f724c8f1bbf89cf4583b1141a	48	https://raw.githubusercontent.com/1003mjin/NoteRPG/main/files/iris.properties	keep
 file	mods/PlayerAnimationLibMerged-1.2.9+mc.26.1.jar	4c229dc8d0e86c7be808b868a884d66d1b595d08bf571eebb28d84ae0c71192bc7459fb0f4df2e6ef9420c3be8c2a9099d6b55b0285df3c166dfc0196ed0056c	401515	https://cdn.modrinth.com/data/ha1mEyJS/versions/xzViDgSE/PlayerAnimationLibMerged-1.2.9%2Bmc.26.1.jar
 file	mods/BendableCuboidsMerged-2.0.2+mc.26.1.2.jar	442e32c4eec5beda60d8efb2c8d3d8eda46d427a934f73a97c57395eff728e0ab59da03a825d3feb33537061c11a403da52a0af1b76593a2be373087b4c08b0a	50498	https://cdn.modrinth.com/data/OI3FlFon/versions/beAwFUUC/BendableCuboidsMerged-2.0.2%2Bmc.26.1.2.jar
