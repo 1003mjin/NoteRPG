@@ -15,7 +15,7 @@
    ```
 
 4. **실행** — 생긴 *공책 RPG* 인스턴스를 더블클릭합니다.
-   - 처음 실행할 때는 마인크래프트 26.1.2, NeoForge, Java 25, 모드(약 52MB)를 받느라 몇 분 걸립니다.
+   - 처음 실행할 때는 마인크래프트 26.1.2, NeoForge, Java 25, 모드(약 90MB)를 받느라 몇 분 걸립니다.
    - 작은 "공책 RPG 업데이트" 창이 뜨고 진행 막대가 찹니다. 다 차면 게임이 켜집니다.
    - Java를 찾을 수 없다는 창이 뜨면 *Download* / *자동 설치*를 누르면 됩니다.
 
@@ -23,12 +23,14 @@
 
 | 모드 | 용도 |
 |---|---|
-| 공책 RPG (silentsky) | 대검·모션 등 본편 |
+| 공책 RPG (silentsky) | 본편: 대검·스태미나·회피·가드·강인도·파티·지도·강화 |
+| GeckoLib | 몬스터 모델·애니메이션 |
 | Player Animation Library, Bendable Cuboids | 플레이어 애니메이션 |
 | Shoulder Surfing Reloaded | 어깨 너머 3인칭 카메라 |
 | Sodium + Iris | 최적화·쉐이더 (Noble · BSL · Kappa · Solas 쉐이더 포함, 기본은 꺼짐) |
 | Distant Horizons | 먼 지형 표시 |
-| Xaero's Minimap | 미니맵 |
+| Entity Culling, Better Block Entities | 최적화 |
+| Essential | 친구 초대 (ESC → Invite Friends, 포트포워딩 없이 같이 하기) |
 
 쉐이더 켜기: 게임 안에서 *옵션 → 비디오 설정 → Shader Packs* 에서 원하는 것 선택. 쉐이더 파일은 Modrinth 공식 링크에서 받아요.
 
