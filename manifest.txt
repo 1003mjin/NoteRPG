@@ -1,9 +1,9 @@
 # 공책 RPG modpack manifest (read by nrpg-updater.jar). tab separated: file <path> <sha512> <size> <url> [keep]
-pack	0.2.5
+pack	0.2.6
 minecraft	26.1.2
 neoforge	26.1.2.76
 file	config/iris.properties	6149621f3e30c4cb6ab4ba585ae874848e5c8321a963995f80dd876ddabb9dac7acba5d5d7e4b430c29a864f2d9006c1ebb7851f724c8f1bbf89cf4583b1141a	48	https://raw.githubusercontent.com/1003mjin/NoteRPG/main/files/iris.properties	keep
-file	mods/silentsky.jar	ca17d8caf24d9ca6580faf83c050030a3e65decaef75d196e2ab35aa61ccfd85227340e583ad2a18dc4568ced462adba652e7788ada9f16e0c79f167fd02cf30	9122472	https://raw.githubusercontent.com/1003mjin/NoteRPG/main/files/silentsky-0.2.5.jar
+file	mods/silentsky.jar	345c85980a8572b9f5fb2e589983d471543c5fd2b7445ff7cee8a86f052d4e986404714af62b57d27074dc0912c022006356021c47d2d1740ef11b4e8c3c323b	127334573	https://github.com/1003mjin/NoteRPG/releases/download/v0.2.6/silentsky-0.2.6.jar
 file	mods/BendableCuboidsMerged-2.0.2+mc.26.1.2.jar	442e32c4eec5beda60d8efb2c8d3d8eda46d427a934f73a97c57395eff728e0ab59da03a825d3feb33537061c11a403da52a0af1b76593a2be373087b4c08b0a	50498	https://cdn.modrinth.com/data/OI3FlFon/versions/beAwFUUC/BendableCuboidsMerged-2.0.2%2Bmc.26.1.2.jar
 file	mods/DistantHorizons-3.3.3-26.1.2-fabric-neoforge.jar	c008cca63283fababf354ddc88bf76318aeea760da83cd1a491d024c369dd79b8c76fa586b05d8f001908ae7155f1e05a350e41d0476d6336bf3f9ac8a96129a	28281131	https://cdn.modrinth.com/data/uCdwusMi/versions/QHxoccsN/DistantHorizons-3.3.3-26.1.2-fabric-neoforge.jar
 file	mods/Essential-1.5.2-26.1.2.jar	9ccd5d5aa2ece2b5ec15528c1205b187e7d49159d9b6a78a6272e24b5168a4c453a312e2c4aa87e7338f968e8a4a19ca17039ae3f7055eb01be5023586976c08	51784852	https://cdn.modrinth.com/data/k2ZPuTBm/versions/pQcX4bsw/Essential_1-5-2_neoforge_26-1-2.jar
@@ -18,3 +18,6 @@ file	shaderpacks/Noble v1.9.9.zip	737d87aebd18aa594b43f5f7ea3cbabb88d99de7d9ea2a
 file	shaderpacks/BSL_v10.1.8.zip	94a3c25d6820868db624e11347873e6b572e7cd571967d9ac6f4690ca5d37ca302a7645d85eec800e0654541e3825fba14d37b5a25d3996aaf038178552be26f	1134153	https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip
 file	shaderpacks/Kappa_v5.3.zip	1103f42fe599ac6634675aa58e17de94b77b89ba148f30f3b4168eaebfe9e6ebc7fec76968c33b145d64e3234746efe3a932e0c2c46785f7e1b5b8bda8d355f9	3872527	https://cdn.modrinth.com/data/Y8161YLz/versions/8p4viq8V/Kappa_v5.3.zip
 file	shaderpacks/Solas Shader V3.9.zip	754f88b030fc26a6284bc7fdede886af494b227a67e716ce89c8ec5a185f8ad33d0aeac573245c5e39621ac5b24b4778d50ce566647135c2f1b2f63643901c69	1243081	https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip
+file	shaderpacks/photon_v1.4.zip	2dec87084dccf91a72a06235ecbfb3627f066699b5f70583f06077cba61433aedbfa6af28eb68bf1cdc726149cc3d9a587517cfab59e6a24e9d6a40b6874d655	3857333	https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip
+file	shaderpacks/Reverie-v1.1.zip	d739e24de6c9c0bdd071e4fe283e4856b363ecd1f9a7386f9bd68d988a5e3d323f8426c30d0343075c041a9c9d6a1290b261e4f0a8dcb95cb578b7d861096b31	4245418	https://cdn.modrinth.com/data/frac8sks/versions/1xQEpr00/Reverie%20v1.1.zip
+file	shaderpacks/Helian-MMCO-v1.4.1-Sundial-Lite-edit.zip	00567405e3631f3ce6f52091a45e567723af46010989ed64eaaf62e333b905f0b23db7a1ac20834110cb9f8c03326e9396476bc23b2536bea0fd1d6d53ba256b	1409875	https://cdn.modrinth.com/data/oUtFVqSY/versions/hdkHO38Q/Helian-MMCO%20v1.4.1%20%28Sundial%20Lite%20edit%29.zip

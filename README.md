@@ -15,7 +15,7 @@
    ```
 
 4. **실행** — 생긴 *공책 RPG* 인스턴스를 더블클릭합니다.
-   - 처음 실행할 때는 마인크래프트 26.1.2, NeoForge, Java 25, 모드(약 90MB)를 받느라 몇 분 걸립니다.
+   - 처음 실행할 때는 마인크래프트 26.1.2, NeoForge, Java 25, 모드(약 220MB)를 받느라 몇 분 걸립니다.
    - 작은 "공책 RPG 업데이트" 창이 뜨고 진행 막대가 찹니다. 다 차면 게임이 켜집니다.
    - Java를 찾을 수 없다는 창이 뜨면 *Download* / *자동 설치*를 누르면 됩니다.
 
@@ -27,7 +27,7 @@
 | GeckoLib | 몬스터 모델·애니메이션 |
 | Player Animation Library, Bendable Cuboids | 플레이어 애니메이션 |
 | Shoulder Surfing Reloaded | 어깨 너머 3인칭 카메라 |
-| Sodium + Iris | 최적화·쉐이더 (Noble · BSL · Kappa · Solas 쉐이더 포함, 기본은 꺼짐) |
+| Sodium + Iris | 최적화·쉐이더 (Noble · BSL · Kappa · Solas · Photon · Reverie · Helian 쉐이더 포함, 기본은 꺼짐) |
 | Distant Horizons | 먼 지형 표시 |
 | Entity Culling, Better Block Entities | 최적화 |
 | Essential | 친구 초대 (ESC → Invite Friends, 포트포워딩 없이 같이 하기) |
